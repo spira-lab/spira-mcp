@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spira": {
+      "type": "http",
+      "url": "https://spira.ai/api/mcp"
+    }
+  }
+}
