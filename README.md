@@ -45,6 +45,11 @@ Add a server named `spira` with the URL `https://spira.ai/api/mcp` to the client
 }
 ```
 
+## One-click install
+
+- Cursor: [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=Spira&config=eyJ0eXBlIjoiaHR0cCIsInVybCI6Imh0dHBzOi8vc3BpcmEuYWkvYXBpL21jcCJ9)
+- Claude Code: `claude mcp add --transport http -s user spira https://spira.ai/api/mcp`
+
 ## Links
 
 - Setup hub: https://spira.ai/mcp
