@@ -1,0 +1,30 @@
+{
+  "name": "spira",
+  "displayName": "Spira",
+  "version": "1.0.0",
+  "description": "Create social videos, images and voice-overs with AI, and publish them to connected accounts.",
+  "author": {
+    "name": "Spira",
+    "email": "luzeya1@spira.ai"
+  },
+  "homepage": "https://spira.ai/mcp",
+  "repository": "https://github.com/spira-lab/spira-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "spira",
+    "video",
+    "image",
+    "voice-over",
+    "social-media",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "video",
+    "images",
+    "voice",
+    "social-media",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
